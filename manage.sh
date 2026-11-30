@@ -240,13 +240,19 @@ rollback_update() {
   return 1
 }
 
+# What the last action_update ended in: ok, skipped, failed or rolled_back
+# (`tifusi panel update` exits non-zero for anything but ok, so a script sees it).
+UPDATE_RESULT=""
+
 action_update() {
+  UPDATE_RESULT=failed
   info "Checking for local changes..."
   # .rollback/ is this command's own snapshot from the last update. Counted as a local change,
   # it made every update after the first one refuse to run.
   if [ -n "$(git status --porcelain 2>/dev/null | grep -v '^?? \.rollback/$' || true)" ]; then
     warn "This install has local changes (git status isn't clean) — not overwriting them."
     warn "Resolve or commit them yourself, then run this again. Skipping update."
+    UPDATE_RESULT=skipped
     return
   fi
 
@@ -275,10 +281,32 @@ action_update() {
   if [ "$up_ok" = 1 ] && wait_healthy 90; then
     info "Updated to $(cat backend/VERSION 2>/dev/null || echo '?') — healthy."
     info "The rollback snapshot is kept at $ROLLBACK_DIR until the next update."
+    UPDATE_RESULT=ok
     send_update_report ok
   elif rollback_update; then
+    UPDATE_RESULT=rolled_back
     send_update_report rolled_back
   fi
+}
+
+# Run by tifusi-panel-update.service when the panel asked for an update
+# (scripts/install-commands.sh). Writes the outcome where the panel reads it.
+action_update_from_panel() {
+  local dir="$INSTALL_DIR/data/panel-update" from to started
+  [ -f "$dir/request" ] || return 0
+  rm -f "$dir/request"
+  from="$(cat backend/VERSION 2>/dev/null || echo '?')"
+  started="$(date -u +%Y-%m-%dT%H:%M:%SZ)"
+  write_update_status running "$from" "" "$started" ""
+  action_update > "$dir/update.log" 2>&1 < /dev/null || true
+  to="$(cat backend/VERSION 2>/dev/null || echo '?')"
+  write_update_status "${UPDATE_RESULT:-failed}" "$from" "$to" "$started" "$(date -u +%Y-%m-%dT%H:%M:%SZ)"
+}
+
+write_update_status() {
+  local dir="$INSTALL_DIR/data/panel-update"
+  printf '{"state":"%s","from":"%s","to":"%s","started_at":"%s","finished_at":"%s"}\n' "$@" > "$dir/status.json.tmp" \
+    && mv -f "$dir/status.json.tmp" "$dir/status.json"
 }
 
 # Best-effort Telegram report from inside the panel; never fails the update.
@@ -743,7 +771,9 @@ menu() {
 # A single argument runs one action non-interactively (`tifusi panel update`,
 # `tifusi panel status`, ...) for scripting/cron; no args drops into the menu loop.
 case "${1:-}" in
-  update) action_update ;;
+  update) action_update; [ "$UPDATE_RESULT" = ok ] || exit 2 ;;
+  update-from-panel) action_update_from_panel ;;
+  update-trigger) source scripts/install-commands.sh; install_update_trigger; info "Panel update button enabled." ;;
   port) action_change_port ;;
   ssl) action_get_ssl ;;
   key) action_admin_key ;;
