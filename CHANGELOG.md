@@ -1,10 +1,11 @@
 # Changelog
 
-## Updates to v1.0.4 — 2026-11-30
+## v1.0.5 — 2026-11-30
 
 - Daily backup to Telegram: **Settings › Backup** sends the panel database every day at a set time (Iran time), to the notifications chat or another chat and forum topic, with an optional password, plus a **Send now** button. Encrypted files open with `openssl enc -d -aes-256-cbc -pbkdf2 -iter 200000`, and the panel's restore takes them with the same password.
 - Xray update from the panel: **Nodes › More › Update Xray** lists the official Xray-core releases (older ones too, to go back). The node checks the SHA-256, the version and every config before switching, and goes back by itself if Xray doesn't stay up. The chosen version is kept: after a node update the panel puts it back and says so on Telegram.
 - Panel update from the panel: **Settings › Panel update**, with the same rollback as `tifusi panel update`.
+- Notifications: each kind (node down/up, user expired, data limit, Xray put back, SSL renewed/failed, update report) has its own switch for Telegram and Discord.
 - Quick search (Ctrl-K) finds a user by name, note, or a pasted subscription link.
 - The dashboard installs as an app (PWA).
 - `tifusi panel update` exits with an error when the update was skipped or rolled back, so a nightly script no longer reports success for it.

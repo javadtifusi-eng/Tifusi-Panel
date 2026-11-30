@@ -30,11 +30,42 @@
 
 ## امکانات
 
-- **همه‌ی پروتکل‌ها روی یک نود**: VLESS + REALITY، VMess، Trojan، Shadowsocks، Hysteria2، WireGuard، IKEv2، L2TP و PPTP.
-- **تانل برای ایران**: TCP، TLS، WebSocket، mux، Stealth، KCP، Spoof و CDN، با زنجیره‌ی چندمرحله‌ای.
-- **یک لینک اشتراک** برای v2rayNG، Clash، sing-box، آیفون و اپ اندروید تیفوسی.
-- **آپدیت امن** که اگر خراب شد خودش برمی‌گردد، و نود جایگزین وقتی یک آی‌پی فیلتر شد.
-- **نمایندگان**، محدودیت دستگاه و ربات فروش تلگرام.
+<table>
+<tr>
+<td align="center" width="33%"><h3>⚡</h3><b>نصب با یک دستور</b><br /><sub>پنل آماده در چند دقیقه</sub></td>
+<td align="center" width="33%"><h3>💻</h3><b>همه‌ی پروتکل‌ها</b><br /><sub>روی یک نود</sub></td>
+<td align="center" width="33%"><h3>🚇</h3><b>تانل ضدفیلتر</b><br /><sub>نصب آنلاین با SSH از داخل پنل، یا آفلاین با بسته</sub></td>
+</tr>
+<tr>
+<td align="center" width="33%"><h3>🔗</h3><b>یک لینک اشتراک</b><br /><sub>برای همه‌ی اپ‌ها و دستگاه‌ها</sub></td>
+<td align="center" width="33%"><h3>📱</h3><b>اپ اختصاصی IKEv2</b><br /><sub>وصل شدن با یک لمس</sub></td>
+<td align="center" width="33%"><h3>👥</h3><b>مدیریت کامل کاربران</b><br /><sub>حجم، زمان، سرعت و تعداد دستگاه</sub></td>
+</tr>
+<tr>
+<td align="center" width="33%"><h3>💼</h3><b>نمایندگان فروش</b><br /><sub>با اختیارات جدا</sub></td>
+<td align="center" width="33%"><h3>🤖</h3><b>ربات فروش تلگرام</b><br /><sub>کیف پول و پرداخت</sub></td>
+<td align="center" width="33%"><h3>🖥️</h3><b>نودها از داخل پنل</b><br /><sub>نصب از راه SSH</sub></td>
+</tr>
+<tr>
+<td align="center" width="33%"><h3>🔄</h3><b>نود جایگزین</b><br /><sub>وقتی آی‌پی فیلتر شد</sub></td>
+<td align="center" width="33%"><h3>🚚</h3><b>انتقال پنل و نود</b><br /><sub>به سرور دیگر، بدون قطعی</sub></td>
+<td align="center" width="33%"><h3>⬆️</h3><b>آپدیت از داخل پنل</b><br /><sub>با برگشت خودکار</sub></td>
+</tr>
+<tr>
+<td align="center" width="33%"><h3>💾</h3><b>بکاپ خودکار</b><br /><sub>به تلگرام، بازیابی با یک کلیک</sub></td>
+<td align="center" width="33%"><h3>🧩</h3><b>ویرایشگر Xray</b><br /><sub>مسیریابی، WARP و بالانسر</sub></td>
+<td align="center" width="33%"><h3>📡</h3><b>سلامت شبکه</b><br /><sub>تست از داخل ایران</sub></td>
+</tr>
+<tr>
+<td align="center" width="33%"><h3>📊</h3><b>داشبورد زنده</b><br /><sub>و نمودار مصرف</sub></td>
+<td align="center" width="33%"><h3>🔔</h3><b>اعلان‌ها</b><br /><sub>تلگرام، دیسکورد و وبهوک</sub></td>
+<td align="center" width="33%"><h3>🔐</h3><b>امنیت</b><br /><sub>ورود دومرحله‌ای و کلید API</sub></td>
+</tr>
+<tr>
+<td align="center" width="33%"><h3>🔍</h3><b>جستجوی سریع</b><br /><sub>با اسم یا لینک</sub></td>
+<td align="center" width="33%"><h3>📲</h3><b>نصب روی گوشی</b><br /><sub>از صفحه‌ی اصلی گوشی</sub></td>
+</tr>
+</table>
 
 نصب و همه‌ی راهنماها در [سایت مستندات](https://javadtifusi-eng.github.io/Tifusi-Panel/fa/) است.
 

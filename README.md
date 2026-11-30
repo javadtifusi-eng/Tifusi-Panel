@@ -28,10 +28,41 @@
 
 ## What you get
 
-- **Every protocol on one node**: VLESS + REALITY, VMess, Trojan, Shadowsocks, Hysteria2, WireGuard, IKEv2, L2TP and PPTP.
-- **Tunnels for Iran**: TCP, TLS, WebSocket, mux, stealth, KCP, spoof and CDN, with multi-hop chains.
-- **One subscription link** for v2rayNG, Clash, sing-box, iPhone and the Tifusi Android app.
-- **Safe updates** that roll themselves back, and a replacement node when an IP is blocked.
-- **Resellers**, device limits and a Telegram sales bot.
+<table>
+<tr>
+<td align="center" width="33%"><h3>⚡</h3><b>One-command install</b><br /><sub>ready in minutes</sub></td>
+<td align="center" width="33%"><h3>💻</h3><b>Every protocol</b><br /><sub>on one node</sub></td>
+<td align="center" width="33%"><h3>🚇</h3><b>Anti-censorship tunnels</b><br /><sub>online install over SSH from the panel, or offline with a package</sub></td>
+</tr>
+<tr>
+<td align="center" width="33%"><h3>🔗</h3><b>One subscription link</b><br /><sub>for every app and device</sub></td>
+<td align="center" width="33%"><h3>📱</h3><b>Dedicated IKEv2 app</b><br /><sub>connect with one tap</sub></td>
+<td align="center" width="33%"><h3>👥</h3><b>Full user control</b><br /><sub>data, time, speed and devices</sub></td>
+</tr>
+<tr>
+<td align="center" width="33%"><h3>💼</h3><b>Resellers</b><br /><sub>with their own permissions</sub></td>
+<td align="center" width="33%"><h3>🤖</h3><b>Telegram sales bot</b><br /><sub>wallet and payments</sub></td>
+<td align="center" width="33%"><h3>🖥️</h3><b>Nodes from the panel</b><br /><sub>installed over SSH</sub></td>
+</tr>
+<tr>
+<td align="center" width="33%"><h3>🔄</h3><b>Replacement node</b><br /><sub>when an IP is blocked</sub></td>
+<td align="center" width="33%"><h3>🚚</h3><b>Move panel or node</b><br /><sub>to another server, no downtime</sub></td>
+<td align="center" width="33%"><h3>⬆️</h3><b>Updates from the panel</b><br /><sub>with automatic rollback</sub></td>
+</tr>
+<tr>
+<td align="center" width="33%"><h3>💾</h3><b>Automatic backups</b><br /><sub>to Telegram, one-click restore</sub></td>
+<td align="center" width="33%"><h3>🧩</h3><b>Xray editor</b><br /><sub>routing, WARP and balancers</sub></td>
+<td align="center" width="33%"><h3>📡</h3><b>Network health</b><br /><sub>tests from inside Iran</sub></td>
+</tr>
+<tr>
+<td align="center" width="33%"><h3>📊</h3><b>Live dashboard</b><br /><sub>and usage charts</sub></td>
+<td align="center" width="33%"><h3>🔔</h3><b>Notifications</b><br /><sub>Telegram, Discord and webhooks</sub></td>
+<td align="center" width="33%"><h3>🔐</h3><b>Security</b><br /><sub>two-factor login and API keys</sub></td>
+</tr>
+<tr>
+<td align="center" width="33%"><h3>🔍</h3><b>Quick search</b><br /><sub>by name or link</sub></td>
+<td align="center" width="33%"><h3>📲</h3><b>Installs on your phone</b><br /><sub>from the home screen</sub></td>
+</tr>
+</table>
 
 Installation and every guide are on the [documentation website](https://javadtifusi-eng.github.io/Tifusi-Panel/en/).
