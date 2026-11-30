@@ -29,6 +29,15 @@ tifusi panel backup
 
 The archive holds the database (and MySQL), `.env` and certificates. Keep it private and keep a copy off the server. In the standard edition, **Settings** also has database backup and restore buttons. Take a fresh backup before restoring.
 
+### Daily backup to Telegram
+
+Under **Settings › Backup** (owner only) the panel sends its database to Telegram every day at a set time (Iran time): to the notifications chat or another chat, and to a forum topic if you give its number. **Send now** sends one right away. With a password the file is encrypted; restore in **Settings** takes it with the same password, and it opens outside the panel too:
+
+```bash
+openssl enc -d -aes-256-cbc -pbkdf2 -iter 200000 -in tifusi-panel-....db.gz.enc -out panel.db.gz
+gunzip panel.db.gz
+```
+
 ## Admins
 
 - The **owner** can do everything. A **limited admin** sees only the sections they are allowed, and only users they created.
